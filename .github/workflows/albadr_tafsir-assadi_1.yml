@@ -3,7 +3,7 @@ run-name:  البحث عن درس جديد | الشيخ د. عبدالرزاق �
 
 on:
   schedule:
-    - cron: "0 */2 * * *"
+    - cron: "17 */2 * * *"
   workflow_dispatch:
 
 permissions:
