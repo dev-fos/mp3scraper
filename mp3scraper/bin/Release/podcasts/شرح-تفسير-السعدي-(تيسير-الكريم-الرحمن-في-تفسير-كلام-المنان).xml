@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes:="http://www.itunes:.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel permissionRevoked="" notes="">
     <title>شرح تفسير السعدي | الشيخ د. عبد الرزاق بن عبد المحسن البدر</title>
     <link>https://www.al-badr.net/sub/456</link>
     <description>يقول الشيخ العثيمين  في التعريف بهذا التفسير، في تقديمه له: انه من أحسن التفاسير حيث كان له ميزات كثيرة :- منها: سهولة العبارة ووضوحها. ومنها: تجنب الحشو والتطويل الذي لا فائدة منه. ومنها: تجنب ذكر الخلاف، إلا أن يكون الخلاف قويًّا تدعو الحاجة إلى ذكره. ومنها: السير على منهج السلف في آيات الصفات، فلا تحريف ولا تأويل يخالف مراد الله بكلامه. ومنها: دقة الاستنباط فيما تدل عليه الآيات من الفوائد والأحكام والحكم. ومنها: أنه كتاب تفسير وتربية على الأخلاق الفاضلة.
 (لمؤلفه عبد الرحمن بن ناصر السعدي) .</description>
     <language>ar</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:48:41 Z</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:36:13 Z</lastBuildDate>
     <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
     <podcast:locked>no</podcast:locked>
     <itunes:image href="https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8f275333de429c9ced6128a8dff756e3.jpg" />
@@ -18,25 +18,15 @@
     <itunes:author>إسلام بودكاست</itunes:author>
     <itunes:complete>Yes</itunes:complete>
     <itunes:type>Serial</itunes:type>
-    <podcast:locked>no</podcast:locked>
-    <itunes::image href="https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes:_square_1400/images.spreaker.com/original/8f275333de429c9ced6128a8dff756e3.jpg" />
-    <itunes::category text="Religion &amp; Spirituality">
-      <itunes::category text="Islam" />
-    </itunes::category>
-    <itunes::explicit>False</itunes::explicit>
-    <itunes::title>شرح تفسير السعدي | الشيخ د. عبد الرزاق بن عبد المحسن البدر</itunes::title>
-    <itunes::author>إسلام بودكاست</itunes::author>
-    <itunes::complete>Yes</itunes::complete>
-    <itunes::type>Serial</itunes::type>
     <image>
-      <url>https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes:_square_1400/images.spreaker.com/original/8f275333de429c9ced6128a8dff756e3.jpg</url>
+      <url>https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8f275333de429c9ced6128a8dff756e3.jpg</url>
       <title>شرح تفسير السعدي | الشيخ د. عبد الرزاق بن عبد المحسن البدر</title>
       <link>https://www.al-badr.net/sub/456</link>
     </image>
     <item>
-      <guid isPermaLink="false">شرح تفسير السعدي (تيسير الكريم الرحمن في تفسير كلام المنان) - 488</guid>
+      <guid isPermaLink="false">شرح تفسير السعدي (تيسير الكريم الرحمن في تفسير كلام المنان) - 490</guid>
       <link>https://www.al-badr.net/sub/456</link>
-      <title>489 تفسير سورة التوبة: من الآية (١٠٧) ﴿وَالَّذِينَ اتَّخَذُوا مَسْجِدًا ضِرَارًا وَكُفْرًا وَتَفْرِيقًا بَيْنَ الْمُؤْمِنِينَ...﴾ 19-07-1448</title>
+      <title>490 تفسير سورة التوبة: من الآية (١١١) ﴿إِنَّ اللَّهَ اشْتَرَى مِنَ الْمُؤْمِنِينَ أَنْفُسَهُمْ وَأَمْوَالَهُمْ بِأَنَّ لَهُمُ الْجَنَّةَ...﴾ 20-07-1448</title>
       <description>• كتاب : تفسير السعدي (تيسير الكريم الرحمن في تفسير كلام المنان) 
 
 • المؤلف : عبد الرحمن بن ناصر السعدي
@@ -46,18 +36,13 @@
 • للمزيد , تابعنا على قناة التيليجرام :
 https://t.me/islampodcast1
 </description>
-      <pubDate>Sun, 27 Dec 2026 05:38:17 Z</pubDate>
-      <enclosure url="http://www.al-badr.net/download/esound/choroohat/tafsir-assidi/488.mp3" type="audio/mpeg" length="11445185" />
-      <atom:updated>2026-12-27T05:38:17Z</atom:updated>
-      <itunes::duration>1907</itunes::duration>
-      <itunes::episode>488</itunes::episode>
-      <itunes::explicit>false</itunes::explicit>
-      <itunes::title>488 تفسير سورة التوبة: من الآية (١٠٥) ﴿وَقُلِ اعْمَلُوا فَسَيَرَى اللَّهُ عَمَلَكُمْ وَرَسُولُهُ وَالْمُؤْمِنُونَ...﴾ 18-07-1448</itunes::title>
-      <link>https://www.al-badr.net/sub/456</link>
-      <itunes:duration>1907</itunes:duration>
-      <itunes:episode>489</itunes:episode>
+      <pubDate>Tue, 29 Dec 2026 05:30:05 Z</pubDate>
+      <enclosure url="http://www.al-badr.net/download/esound/choroohat/tafsir-assidi/490.mp3" type="audio/mpeg" length="14175895" />
+      <a10:updated>2026-12-29T05:30:05Z</a10:updated>
+      <itunes:duration>2362</itunes:duration>
+      <itunes:episode>490</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:title>489 تفسير سورة التوبة: من الآية (١٠٧) ﴿وَالَّذِينَ اتَّخَذُوا مَسْجِدًا ضِرَارًا وَكُفْرًا وَتَفْرِيقًا بَيْنَ الْمُؤْمِنِينَ...﴾ 19-07-1448</itunes:title>
+      <itunes:title>490 تفسير سورة التوبة: من الآية (١١١) ﴿إِنَّ اللَّهَ اشْتَرَى مِنَ الْمُؤْمِنِينَ أَنْفُسَهُمْ وَأَمْوَالَهُمْ بِأَنَّ لَهُمُ الْجَنَّةَ...﴾ 20-07-1448</itunes:title>
       <link>https://www.al-badr.net/sub/456</link>
     </item>
   </channel>
