@@ -1,0 +1,42 @@
+name: Token check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: قراءة المستودع والتحقق من صلاحية الكتابة
+        env:
+          GH_TOKEN: ${{ secrets.R_token }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::السر R_TOKEN غير موجود في mp3scraper"
+            exit 1
+          fi
+          CODE=$(curl -s -o /tmp/repo.json -w '%{http_code}' -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/dev-fos/mp3scraper)
+          echo "HTTP ${CODE}"
+          if [ "$CODE" != "200" ]; then
+            echo "::error::التوكن لا يستطيع قراءة مستودع mp3scraper (HTTP ${CODE}) — المستودع غير مضاف لصلاحيات التوكن"
+            exit 1
+          fi
+          python3 - <<'PY' || { echo "::error::التوكن يقرأ mp3scraper لكن ليس لديه صلاحية كتابة (Contents ليست Read and write)"; exit 1; }
+          import json, sys
+          d = json.load(open('/tmp/repo.json'))
+          p = d.get('permissions', {})
+          print('permissions:', p)
+          sys.exit(0 if p.get('push') else 1)
+          PY
+      - name: Checkout with R_TOKEN
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          token: ${{ secrets.R_token }}
+      - name: اختبار الدفع التجريبي
+        run: |
+          git push --dry-run origin "HEAD:refs/heads/token-check-test" && echo "الدفع التجريبي (dry-run) نجح"
